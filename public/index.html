@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Caro Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h1>🎮 CARO ONLINE</h1>
+
+    <input id="name" placeholder="Nhập tên">
+    <input id="room" placeholder="Tên phòng">
+
+    <button onclick="join()">Vào phòng</button>
+  </div>
+
+  <!-- GAME -->
+  <div id="game" class="hidden">
+
+    <div class="topbar card">
+      <div id="status">Đang chờ...</div>
+      <div id="roomInfo"></div>
+    </div>
+
+    <div id="board" class="board card"></div>
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+
+</body>
+</html>
